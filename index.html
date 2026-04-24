@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FactureChain — Traçabilité électrique sécurisée</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav id="navbar">
+    <div class="logo">Facture<span>Chain</span></div>
+    <div class="nav-right">
+      <div class="hero-badge-nav">
+        <span class="badge-dot"></span>
+        Sécurisée par la Blockchain
+      </div>
+      <a href="#" class="nav-btn outline">S'inscrire</a>
+      <a href="#" class="nav-btn filled">Se connecter</a>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+
+    <!-- Côté gauche : texte + sous-titre + CTA -->
+    <div class="hero-left animate-fade-up">
+      <h1>Votre consommation<br>électrique, <em>tracée</em><br>et <em>sécurisée</em></h1>
+      <p class="hero-sub">
+        FactureChain connecte les abonnés ENEO à leurs données réelles,<br>
+        stockées sur la blockchain. Fini les factures injustes.
+      </p>
+      <button class="btn-discover" id="btnDiscover">
+        Découvrir la solution
+        <span class="btn-arrow">→</span>
+      </button>
+    </div>
+
+    <!-- Côté droit : deux images comme Zumar -->
+    <div class="hero-right animate-fade-left">
+      <!-- Image haute (rectangle, décalée vers le haut-droite) -->
+      <div class="hero-img-top">
+        <img src="5dde967cb1a2c18265d16490f7bd2009_L.jpg" alt="Compteur électrique">
+      </div>
+      <!-- Image basse (rectangle, décalée vers le bas-gauche, superposée) -->
+      <div class="hero-img-bottom">
+        <img src="compteur-electricite.jpg" alt="Abonné ENEO">
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ===================== ORBITE / PARALLAXE ===================== -->
+  <div class="orbit-overlay" id="orbitOverlay">
+    <div class="orbit-scene" id="orbitScene">
+      <div class="orbit-center">
+        <span class="orbit-logo">Facture<em>Chain</em></span>
+      </div>
+      <div class="orbit-ring" id="orbitRing">
+        <div class="orbit-planet" data-section="contexte" style="--i:0">
+          <span>Contexte &amp;<br>Problème</span>
+        </div>
+        <div class="orbit-planet" data-section="fonctionnalites" style="--i:1">
+          <span>Fonctionnalités</span>
+        </div>
+        <div class="orbit-planet" data-section="comment" style="--i:2">
+          <span>Comment<br>ça marche</span>
+        </div>
+        <div class="orbit-planet" data-section="temoignages" style="--i:3">
+          <span>Témoignages</span>
+        </div>
+      </div>
+    </div>
+    <button class="orbit-close" id="orbitClose">✕ Fermer</button>
+  </div>
+
+  <!-- ===================== MODALS SECTIONS ===================== -->
+
+  <!-- CONTEXTE & PROBLEME -->
+  <div class="section-modal" id="modal-contexte">
+    <div class="modal-inner">
+      <button class="modal-close" data-close="contexte">✕</button>
+      <div class="section-tag">Contexte &amp; Problème</div>
+      <h2 class="modal-title">Les abonnés méritent mieux</h2>
+      <p class="modal-sub">Des millions d'abonnés font face chaque mois à des problèmes de facturation sans aucun moyen de vérifier leurs données.</p>
+      <div class="examples-wrapper">
+        <button class="arrow-btn left" data-target="contexte" data-dir="-1">&#8592;</button>
+        <div class="examples-track" id="track-contexte">
+          <div class="example-card active">
+            <div class="prob-icon">📋</div>
+            <h3>Factures incorrectes</h3>
+            <p>Des montants gonflés ou basés sur des estimations erronées sans possibilité de contestation documentée.</p>
+          </div>
+          <div class="example-card">
+            <div class="prob-icon">🔒</div>
+            <h3>Données inaccessibles</h3>
+            <p>L'abonné n'a pas accès à son historique de consommation réel. Tout repose sur la confiance aveugle.</p>
+          </div>
+          <div class="example-card">
+            <div class="prob-icon">⚡</div>
+            <h3>Anomalies non détectées</h3>
+            <p>Les variations inhabituelles de consommation passent inaperçues faute d'outils de surveillance adaptés.</p>
+          </div>
+          <div class="example-card">
+            <div class="prob-icon">📞</div>
+            <h3>Réclamations sans suivi</h3>
+            <p>Les plaintes sont déposées verbalement, sans traçabilité ni garantie de traitement.</p>
+          </div>
+        </div>
+        <button class="arrow-btn right" data-target="contexte" data-dir="1">&#8594;</button>
+      </div>
+      <div class="dots-row" id="dots-contexte"></div>
+    </div>
+  </div>
+
+  <!-- FONCTIONNALITES -->
+  <div class="section-modal" id="modal-fonctionnalites">
+    <div class="modal-inner">
+      <button class="modal-close" data-close="fonctionnalites">✕</button>
+      <div class="section-tag">Fonctionnalités</div>
+      <h2 class="modal-title">Tout ce dont un abonné a besoin</h2>
+      <p class="modal-sub">Une plateforme complète qui met la transparence et la sécurité au cœur de la gestion de l'énergie.</p>
+      <div class="examples-wrapper">
+        <button class="arrow-btn left" data-target="fonctionnalites" data-dir="-1">&#8592;</button>
+        <div class="examples-track" id="track-fonctionnalites">
+          <div class="example-card active">
+            <div class="feat-icon">🔗</div>
+            <h3>Stockage Blockchain</h3>
+            <p>Chaque relevé de consommation est enregistré dans un bloc immuable. Aucune donnée ne peut être modifiée rétrospectivement.</p>
+            <span class="feat-tag">Sécurité maximale</span>
+          </div>
+          <div class="example-card">
+            <div class="feat-icon">📊</div>
+            <h3>Historique de consommation</h3>
+            <p>Visualisez l'évolution de votre consommation mois par mois avec des graphiques clairs et détaillés.</p>
+            <span class="feat-tag">Transparence totale</span>
+          </div>
+          <div class="example-card">
+            <div class="feat-icon">🧾</div>
+            <h3>Mes factures</h3>
+            <p>Consultez, téléchargez et archivez toutes vos factures électroniques en un seul endroit sécurisé.</p>
+            <span class="feat-tag">Tout centralisé</span>
+          </div>
+          <div class="example-card">
+            <div class="feat-icon">🚨</div>
+            <h3>Détection d'anomalies</h3>
+            <p>Alertes automatiques lors de variations inhabituelles de consommation pour protéger l'abonné.</p>
+            <span class="feat-tag">IA intégrée</span>
+          </div>
+          <div class="example-card">
+            <div class="feat-icon">💬</div>
+            <h3>Réclamations tracées</h3>
+            <p>Soumettez et suivez vos réclamations avec un dossier numérique complet et opposable.</p>
+            <span class="feat-tag">Suivi en temps réel</span>
+          </div>
+          <div class="example-card">
+            <div class="feat-icon">📈</div>
+            <h3>Statistiques publiques</h3>
+            <p>Comparez votre consommation à la moyenne de votre quartier et prenez des décisions éclairées.</p>
+            <span class="feat-tag">Données ouvertes</span>
+          </div>
+        </div>
+        <button class="arrow-btn right" data-target="fonctionnalites" data-dir="1">&#8594;</button>
+      </div>
+      <div class="dots-row" id="dots-fonctionnalites"></div>
+    </div>
+  </div>
+
+  <!-- COMMENT CA MARCHE -->
+  <div class="section-modal" id="modal-comment">
+    <div class="modal-inner">
+      <button class="modal-close" data-close="comment">✕</button>
+      <div class="section-tag">Comment ça marche</div>
+      <h2 class="modal-title">Simple comme 1, 2, 3</h2>
+      <p class="modal-sub">FactureChain s'intègre directement avec les relevés ENEO pour offrir une expérience fluide et sécurisée.</p>
+      <div class="examples-wrapper">
+        <button class="arrow-btn left" data-target="comment" data-dir="-1">&#8592;</button>
+        <div class="examples-track" id="track-comment">
+          <div class="example-card active">
+            <div class="step-num-card">1</div>
+            <h3>Création de votre compte abonné</h3>
+            <p>Renseignez votre numéro d'abonné ENEO. FactureChain vérifie et associe automatiquement vos données à votre profil sécurisé.</p>
+          </div>
+          <div class="example-card">
+            <div class="step-num-card">2</div>
+            <h3>Enregistrement sur la blockchain</h3>
+            <p>À chaque relevé, un bloc est créé avec les données horodatées et chiffrées, lié au précédent pour former une chaîne inviolable.</p>
+          </div>
+          <div class="example-card">
+            <div class="step-num-card">3</div>
+            <h3>Accès à votre tableau de bord</h3>
+            <p>Consultez votre consommation en temps réel, vos factures, et recevez des alertes si une anomalie est détectée.</p>
+          </div>
+          <div class="example-card">
+            <div class="step-num-card">4</div>
+            <h3>Réclamez en toute confiance</h3>
+            <p>En cas de litige, utilisez vos données blockchain comme preuve irréfutable auprès des services ENEO.</p>
+          </div>
+        </div>
+        <button class="arrow-btn right" data-target="comment" data-dir="1">&#8594;</button>
+      </div>
+      <div class="dots-row" id="dots-comment"></div>
+    </div>
+  </div>
+
+  <!-- TEMOIGNAGES -->
+  <div class="section-modal" id="modal-temoignages">
+    <div class="modal-inner">
+      <button class="modal-close" data-close="temoignages">✕</button>
+      <div class="section-tag">Témoignages</div>
+      <h2 class="modal-title">Ce qu'en disent les abonnés</h2>
+      <p class="modal-sub">Des abonnés de Yaoundé, Douala et Bafoussam témoignent de leur expérience avec FactureChain.</p>
+      <div class="examples-wrapper">
+        <button class="arrow-btn left" data-target="temoignages" data-dir="-1">&#8592;</button>
+        <div class="examples-track" id="track-temoignages">
+          <div class="example-card active">
+            <div class="stars">★★★★★</div>
+            <p class="testi-quote">"Grâce à FactureChain, j'ai pu prouver que ma facture de décembre était basée sur une estimation incorrecte. Le remboursement a été traité en 3 jours."</p>
+            <div class="testi-author">
+              <div class="avatar">NK</div>
+              <div class="author-info">
+                <div class="name">Nkolo Kamga</div>
+                <div class="role">Abonné, Yaoundé</div>
+              </div>
+            </div>
+          </div>
+          <div class="example-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-quote">"Je consulte mon tableau de bord chaque semaine. L'alerte d'anomalie m'a permis de détecter un problème sur mon compteur avant une facture exorbitante."</p>
+            <div class="testi-author">
+              <div class="avatar">AB</div>
+              <div class="author-info">
+                <div class="name">Aïssatou Bello</div>
+                <div class="role">Abonnée, Douala</div>
+              </div>
+            </div>
+          </div>
+          <div class="example-card">
+            <div class="stars">★★★★☆</div>
+            <p class="testi-quote">"La transparence que ça apporte est révolutionnaire. On peut enfin comparer sa consommation avec son quartier."</p>
+            <div class="testi-author">
+              <div class="avatar">JM</div>
+              <div class="author-info">
+                <div class="name">Jean-Marie Mba</div>
+                <div class="role">Abonné, Bafoussam</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="arrow-btn right" data-target="temoignages" data-dir="1">&#8594;</button>
+      </div>
+      <div class="dots-row" id="dots-temoignages"></div>
+    </div>
+  </div>
+
+  <!-- ===================== TECHNOLOGIE ===================== -->
+  <section class="blockchain" id="technologie">
+    <div class="section-header">
+      <div class="section-tag green-tag">La technologie</div>
+      <h2 class="section-title white-title">La blockchain expliquée simplement</h2>
+      <p class="section-sub white-sub">Chaque relevé est un maillon de la chaîne. Si quelqu'un tente de modifier un bloc, toute la chaîne est invalidée automatiquement.</p>
+    </div>
+    <div class="chain-visual">
+      <div class="chain-row">
+        <div class="bchain-block animate-on-scroll">
+          <div class="block-hash">#0001 — 3f8a9c2e</div>
+          <div class="block-data"><strong>Janvier 2026</strong><br>Conso : 312 kWh<br>Montant : 22 400 FCFA<br>Statut : ✓ Validé</div>
+        </div>
+        <div class="chain-gap">→</div>
+        <div class="bchain-block animate-on-scroll">
+          <div class="block-hash">#0002 — 7b4d1e6a</div>
+          <div class="block-data"><strong>Février 2026</strong><br>Conso : 298 kWh<br>Montant : 21 150 FCFA<br>Statut : ✓ Validé</div>
+        </div>
+        <div class="chain-gap">→</div>
+        <div class="bchain-block animate-on-scroll">
+          <div class="block-hash">#0003 — 2c9f5b8d</div>
+          <div class="block-data"><strong>Mars 2026</strong><br>Conso : 342.8 kWh<br>Montant : 24 560 FCFA<br>Statut : ✓ Validé</div>
+        </div>
+        <div class="chain-gap">→</div>
+        <div class="bchain-block pending animate-on-scroll">
+          <div class="block-hash pending-hash">#0004 — En cours...</div>
+          <div class="block-data"><strong>Avril 2026</strong><br>Conso : calcul...<br>Montant : estimation<br>Statut : ⏳ En attente</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
+  <section class="cta-section" id="cta-section">
+    <div class="cta-box animate-on-scroll">
+      <h2>Prenez le contrôle de votre consommation</h2>
+      <p>Rejoignez des milliers d'abonnés qui font confiance à FactureChain pour sécuriser leurs données énergétiques.</p>
+      <button class="btn-primary">Créer mon compte gratuitement →</button>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">Facture<span>Chain</span></div>
+        <p>La plateforme blockchain de traçabilité des consommations électriques pour les abonnés ENEO au Cameroun.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Plateforme</h4>
+        <ul>
+          <li><a href="#">Tableau de bord</a></li>
+          <li><a href="#">Mes factures</a></li>
+          <li><a href="#">Historique</a></li>
+          <li><a href="#">Réclamations</a></li>
+          <li><a href="#">Statistiques</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Informations</h4>
+        <ul>
+          <li><a href="#">À propos</a></li>
+          <li><a href="#">Comment ça marche</a></li>
+          <li><a href="#">Sécurité</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 FactureChain. Tous droits réservés.</p>
+      <div class="powered"><div class="chain-dot"></div> Sécurisé par la Blockchain</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
